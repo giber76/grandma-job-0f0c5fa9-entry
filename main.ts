@@ -3,12 +3,12 @@ import { join } from "node:path";
 
 // Explain Your Job to Grandma in One Line — one sentence, at most
 // 25 words, explaining a modern job so grandma gets it and laughs.
-// The line names the job outright (content moderator), says plainly
-// what the work is (reading the internet's nastiest comments), and
-// lands the joke on a kitchen-table image grandma knows: her recipe
-// group peacefully arguing about raisins. 20 words, 130 characters.
+// The line names the job outright (content moderator), then translates
+// the work into a chore grandma knows -- sweeping nastiness off the
+// porch -- and lands the joke on her recipe group arguing about
+// raisins in peace. 24 words, inside the 1-200 character gate.
 const LINE =
-  "Grandma, I'm a content moderator: I read the internet's nastiest comments so your recipe group can peacefully argue about raisins.";
+  "Grandma, I'm a content moderator: I sweep the internet's nastiest comments off the porch so your recipe group can argue about raisins in peace.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
